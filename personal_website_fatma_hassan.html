@@ -1,0 +1,196 @@
+// ===================== index.html =====================
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="د. فاطمة حسن - تعليم اللغة العربية والقراءات بأسلوب عالمي احترافي.">
+<title>د. فاطمة حسن | Personal Brand</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Playfair+Display:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dark">
+
+<nav class="navbar">
+  <div class="logo">FH</div>
+  <div class="nav-links">
+    <a href="#about">عنّي</a>
+    <a href="#services">الخدمات</a>
+    <a href="#courses">الدورات</a>
+    <a href="#contact">تواصل</a>
+  </div>
+  <button onclick="toggleMode()">🌙</button>
+</nav>
+
+<header class="hero">
+  <div class="hero-overlay"></div>
+  <h1>د. فاطمة حسن</h1>
+  <p class="title">خبيرة تعليم اللغة العربية والقراءات</p>
+  <p class="intro">حيث تلتقي الأصالة مع الابتكار لصناعة تجربة تعليمية عالمية</p>
+  <div class="cta">
+    <a href="#courses">ابدأ رحلتك</a>
+    <a href="#contact">احجز الآن</a>
+  </div>
+</header>
+
+<section id="about">
+  <h2>الهوية الأكاديمية</h2>
+  <p>
+    أستاذة دكتور متخصصة في علوم اللغة العربية والقراءات، أقدم نموذجًا متقدمًا للتعليم يجمع بين العمق العلمي والتقنيات الحديثة، مما يمكن الطلاب من تحقيق فهم حقيقي وإتقان عملي.
+  </p>
+</section>
+
+<section id="brand-values">
+  <h2>قيمي</h2>
+  <div class="grid">
+    <div class="card">الإتقان العلمي</div>
+    <div class="card">تبسيط المعرفة</div>
+    <div class="card">تعليم عالمي</div>
+    <div class="card">ابتكار مستمر</div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>الخدمات</h2>
+  <div class="grid">
+    <div class="card">تعليم اللغة العربية</div>
+    <div class="card">القراءات والتجويد</div>
+    <div class="card">إشراف أكاديمي</div>
+    <div class="card">استشارات تعليمية</div>
+  </div>
+</section>
+
+<section id="courses">
+  <h2>الدورات الاحترافية</h2>
+  <div class="grid">
+    <div class="card highlight">
+      <h3>النحو التطبيقي</h3>
+      <p>تحويل القواعد إلى مهارة عملية</p>
+      <button>اشترك الآن</button>
+    </div>
+    <div class="card highlight">
+      <h3>إتقان التجويد</h3>
+      <p>تعلم التلاوة بإتقان</p>
+      <button>اشترك الآن</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>ابدأ الآن</h2>
+  <div class="cta">
+    <a href="https://wa.me/201XXXXXXXXX">واتساب</a>
+    <a href="#">LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 د. فاطمة حسن | جميع الحقوق محفوظة</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
+
+// ===================== css/style.css =====================
+:root{
+  --bg:#0b0b15;
+  --text:#ffffff;
+  --primary:#c9a96e; /* ذهبي فاخر */
+  --secondary:#8b5cf6;
+}
+
+body{
+  margin:0;
+  font-family:'Cairo',sans-serif;
+  background:var(--bg);
+  color:var(--text);
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  padding:15px 25px;
+  position:fixed;
+  width:100%;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter:blur(10px);
+}
+
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:22px;
+  color:var(--primary);
+}
+
+.hero{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  background:linear-gradient(180deg,#0b0b15,#141427);
+}
+
+.hero h1{
+  font-size:48px;
+  margin:0;
+}
+
+.title{opacity:.8;margin:10px 0;}
+
+.cta a{
+  background:var(--primary);
+  color:black;
+  padding:12px 25px;
+  border-radius:30px;
+  margin:10px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+section{
+  padding:80px 20px;
+  max-width:1100px;
+  margin:auto;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  padding:25px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.05);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.highlight{
+  border:1px solid var(--primary);
+}
+
+// ===================== js/script.js =====================
+function toggleMode(){
+  document.body.classList.toggle('dark');
+}
+
+window.addEventListener('scroll',()=>{
+  document.querySelectorAll('section').forEach(sec=>{
+    let top=sec.getBoundingClientRect().top;
+    if(top<window.innerHeight-100){
+      sec.style.opacity=1;
+      sec.style.transform='translateY(0)';
+      sec.style.transition='1s';
+    }
+  });
+});
